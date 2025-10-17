@@ -1,0 +1,72 @@
+/* Fundo da página */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+}
+
+/* Card do formulário */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 400px;
+  padding: 2rem;
+  background-color: #ffffffcc; /* branco semi-transparente */
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  backdrop-filter: blur(5px);
+  transition: transform 0.3s;
+}
+
+/* Pequena animação ao passar o mouse no card */
+form:hover {
+  transform: translateY(-5px);
+}
+
+/* Inputs */
+input {
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+/* Efeito de foco nos inputs */
+input:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+  outline: none;
+}
+
+/* Botão */
+button {
+  padding: 0.7rem;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+/* Efeito hover no botão */
+button:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+}
+
+/* Título centralizado */
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
